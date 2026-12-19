@@ -1,6 +1,5 @@
-﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml version="1.0" encoding="UTF-8"?>
 <LanguageData>
-  
   <!-- EN: AW109 Agusta Westland (Transport) -->
   <ELIFAW109VTransport.label>AW109 Agusta Westland (Transport)</ELIFAW109VTransport.label>
   <!-- EN: <size=14><b>DESCRIPTION:</b></size>\nThe AW109 is a helicopter designed for extremely long range quick deploy transport of goods and personnel.\n\n<size=14><b>BASIC STATS:</b></size>\nHealth: 1500\n\n<size=14><b>LOGISTICS POTENTIAL:</b></size>\nCargo Capacity: 900kg\nSpeed: 9\nPassenger Capacity: 1-8\nFuel Per Tile: 9\nFuel Capacity: 1170\nRound Trip Range: 65\nFull Range: 130\nInternal Power: 1200w\n\n<size=14><b>ATTACK POTENTIAL:</b></size>\nBombing Run Capacity: n/a\nPrecision Run Capacity: n/a\nSpread: n/a\nDistance between drops: n/a -->
@@ -27,5 +26,4 @@ Spread: n/a
 Distance between drops: n/a</ELIFAW109VTransport.description>
   <!-- EN: {0} is ready to launch again. -->
   <ELIFAW109VTransport.comps.CompLaunchable.cooldownEndedMessage>{0} is ready to launch again.</ELIFAW109VTransport.comps.CompLaunchable.cooldownEndedMessage>
-  
 </LanguageData>

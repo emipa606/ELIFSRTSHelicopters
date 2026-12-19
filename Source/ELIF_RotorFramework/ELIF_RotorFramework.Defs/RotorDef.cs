@@ -7,41 +7,39 @@ namespace ELIF_RotorFramework.Defs;
 [Serializable]
 public class RotorDef : Def
 {
-	public bool isVertical;
+    public bool antiClockwise;
 
-	public bool isTail;
+    public float bladeSize;
 
-	public bool antiClockwise;
+    public float drawLayerOffset;
 
-	public float bladeSize;
+    public DrawerType drawerType = DrawerType.RealtimeOnly;
 
-	public float horizontalOffset;
+    public ThingDef dust;
 
-	public float verticalOffset;
+    public Graphic graphic = BaseContent.BadGraphic;
 
-	public float drawLayerOffset;
+    public GraphicData graphicData;
 
-	public ThingDef dust;
+    public float horizontalOffset;
 
-	public DrawerType drawerType = DrawerType.RealtimeOnly;
+    public bool isTail;
+    public bool isVertical;
 
-	public GraphicData graphicData;
+    public float verticalOffset;
 
-	public Graphic graphic = BaseContent.BadGraphic;
+    public override void PostLoad()
+    {
+        if (graphicData == null)
+        {
+            return;
+        }
 
-	public override void PostLoad()
-	{
-		if (graphicData == null)
-		{
-			return;
-		}
-		LongEventHandler.ExecuteWhenFinished(delegate
-		{
-			if (graphicData.shaderType == null)
-			{
-				graphicData.shaderType = ShaderTypeDefOf.Cutout;
-			}
-			graphic = graphicData.Graphic;
-		});
-	}
+        LongEventHandler.ExecuteWhenFinished(delegate
+        {
+            graphicData.shaderType ??= ShaderTypeDefOf.Cutout;
+
+            graphic = graphicData.Graphic;
+        });
+    }
 }

@@ -6,18 +6,17 @@ namespace ELIF_RotorFramework.Components;
 
 public class CompProps_Rotor : CompProperties
 {
-	public float rotationMaxSpeed;
+    public int indentTick;
 
-	public float rotationAcceleration;
+    public float rotationAcceleration;
 
-	public float rotationDeceleration;
+    public float rotationDeceleration;
+    public float rotationMaxSpeed;
 
-	public int indentTick;
+    public List<RotorDef> rotors = [];
 
-	public List<RotorDef> rotors = new List<RotorDef>();
-
-	public CompProps_Rotor()
-	{
-		compClass = typeof(RotorComponent);
-	}
+    public CompProps_Rotor()
+    {
+        compClass = typeof(RotorComponent);
+    }
 }

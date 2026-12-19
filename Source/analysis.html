@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="color-scheme" content="light dark">
+<title>[ELIF] SRTS - Helicopters (Continued) analysis</title>
+</head>
+<body>
+<h1>[ELIF] SRTS - Helicopters (Continued) analysis</h1>
+<h2 id="recommendations">Recommendations</h2>
+<h3 id="highest-priority">Highest Priority</h3>
+<ol>
+<li><strong>Title:</strong> Rotor stops spinning when empty
+<ul>
+<li><strong>Implementation Idea:</strong> Ensure the rotor stops spinning when there are no items in the helicopter. This could involve checking if the transportable items in the helicopter are empty and then stopping the rotor.</li>
+<li><strong>Confidence:</strong> High</li>
+<li><strong>Source:</strong> Trello card <a href="https://trello.com/c/XBsIqxSa">Trello Card</a></li>
+</ul>
+</li>
+</ol>
+<h2 id="semantic-summary-suggestions-no-trello-cards">Semantic-summary suggestions (no Trello cards)</h2>
+<ol>
+<li><p><strong>Title:</strong> Check for null references in component properties</p>
+<ul>
+<li><strong>Implementation Idea:</strong> Add null checks in the <code>CompProps_Rotor</code> class to prevent potential null reference exceptions. This is based on the assumption that <code>CompProps_Rotor</code> might not always have valid component properties.</li>
+<li><strong>Confidence:</strong> Medium</li>
+<li><strong>Source:</strong> Semantic summary (no Trello card)</li>
+</ul>
+</li>
+<li><p><strong>Title:</strong> Optimize rotor component ticking</p>
+<ul>
+<li><strong>Implementation Idea:</strong> Review the <code>CompTick</code> method in the <code>RotorComponent</code> class to ensure it is optimized for performance. This could involve reducing unnecessary computations or caching results where appropriate.</li>
+<li><strong>Confidence:</strong> Medium</li>
+<li><strong>Source:</strong> Semantic summary (no Trello card)</li>
+</ul>
+</li>
+</ol>
+<h2 id="deferred-work">Deferred Work</h2>
+<ol>
+<li><strong>Title:</strong> Review and refactor rotor definition loading
+<ul>
+<li><strong>Implementation Idea:</strong> Investigate the <code>PostLoad</code> method in the <code>RotorDef</code> class to ensure it is handling rotor definitions correctly and efficiently. This is a larger task that may require more time and testing.</li>
+<li><strong>Confidence:</strong> Low</li>
+<li><strong>Source:</strong> Semantic summary (no Trello card)</li>
+</ul>
+</li>
+</ol>
+
+</body>
+</html>

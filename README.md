@@ -1,11 +1,12 @@
-# [[ELIF] SRTS - Helicopters (Continued)](https://steamcommunity.com/sharedfiles/filedetails/?id=3732934346)
+# [[ELIF] SRTS - Helicopters (Continued)]()
 
 ![Image](https://img.litet.net/logos/Info.png)
 
 Update of ELIFs mod https://steamcommunity.com/sharedfiles/filedetails/?id=2575097304
 with permission
 
-![Image](https://img.litet.net/logos/Notice.png)
+**The release of RimWorld 1.7 added a system where assets like textures and sounds can be cached to improve performance**.
+To avoid doubling the size of the mod, it was re-released with only this cache included, you can find the previous version of this mod [here](https://steamcommunity.com/sharedfiles/filedetails/?id=3732934346).
 	
 ![Image](https://img.litet.net/logos/OriginalDescription.png)
 
@@ -134,6 +135,4 @@ If you happen to notice any incompatibilities or partial incompatibilities, feel
 -  If you have the solution for a problem, please post it to the GitHub repository.
 -  Use [RimSort](https://github.com/RimSort/RimSort/releases/latest) to sort your mods
 
- 
-
-[![Image](https://img.shields.io/github/v/release/emipa606/ELIFSRTSHelicopters?label=latest%20version&style=plastic&color=9f1111&labelColor=black)](https://steamcommunity.com/sharedfiles/filedetails/changelog/3732934346) | tags: aircraft, transport
+  | aircraft, transport

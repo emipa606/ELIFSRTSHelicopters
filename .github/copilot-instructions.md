@@ -1,37 +1,58 @@
-# GitHub Copilot Instructions for [ELIF] SRTS - Helicopters (Continued)
+# GitHub Copilot Instructions for ELIFSRTSHelicopters (Continued)
 
 ## Mod Overview and Purpose
-The [ELIF] SRTS - Helicopters (Continued) mod brings the utility and style of helicopters to RimWorld, allowing players to engage in air operations without the need for a large runway. Designed to integrate smoothly into the late game, this mod introduces a range of specialized helicopters each tailored for different strategic uses, including bombing and transport missions.
+
+**Mod Name:** [ELIF] SRTS - Helicopters (Continued)
+
+**Description:** 
+Ever wanted to fly through RimWorld with style and practicality? Well, helicopters are here to bring you just that, helicopters have always been the king when it comes to aeronautical utility, the ability for helicopters to land without a runway is incredibly useful, especially when secure spaces are of a premium due to pesky raiders trying to steal your tables, it also allows you to launch attack operations without needing an entire airfield to land on, which is great for retaliation and retaking your stolen tables.
 
 ## Key Features and Systems
-- **Helicopter Varieties**: Four distinct types of helicopters each with unique functionalities ranging from strategic bombing to long-range fast deployment.
-- **Realistic Propeller Mechanics**: Detailed spinning top and tail propellers that engage and disengage during flight transitions.
-- **Dynamic Visual Effects**: Dust and dirt effects emitted when rotors are spinning, adding a visual element to helicopter operations.
-- **Translations**: Support for multiple translations including Chinese, Russian, and Japanese.
-- **Compatibility**: Tested compatibility with mods like AIRDOCK, with noted incompatibilities with Combat Extended.
+
+- **Helicopter Types:** The mod includes 4 specialized helicopters for various use cases: strategic bombing, fast deploy extra-long-range transport, a huge capacity but slow transport, and a fuel-hungry huge capacity fast transport.
+- **Propellers:** Each helicopter has its own unique propeller that ramps up during takeoff and ramps down after landing, and the rotors don't spin when not fueled.
+- **Dust Effects:** Visual effects for dust and dirt are emitted whenever the rotors are spinning.
+- **Compatibility:** Works well with SRTS and other related mods like AIRDOCK. Partial compatibility issues with Combat Extended.
 
 ## Coding Patterns and Conventions
-- **Class Naming**: Use PascalCase for class names like `CompProps_Rotor`, `RotorComponent`, and `RotorDef`.
-- **Method Organization**: Keep related methods grouped within their respective classes for logical organization.
-- **File Layout**: Each class is contained in its own file for clarity and maintainability.
+
+- **C# Files:** 
+  - `CompProps_Rotor.cs`: Contains properties for the rotor component.
+  - `RotorComponent.cs`: Handles the logic for the rotor component.
+  - `RotorDef.cs`: Defines rotor properties.
+
+- **XML Integration:**
+  - The mod defines various helicopter types in XML files, such as `ELIF_AH-1ZAttack_SkyFaller.xml` and `ELIF_AW109Transport_SkyFaller.xml`.
+
+- **Harmony Patching:**
+  - The mod uses Harmony patches to integrate with the base game and other mods. This includes patches for transport jobs and bombing operations.
 
 ## XML Integration
-- **XML Configuration**: Define helicopter properties and behaviors in XML files, linking them with C# components for dynamic interactions.
-- **Mod Extension**: Use XML to extend and override base game classes, enabling custom helicopter functionality.
+
+- **Def Files:** The mod uses XML def files to define various helicopter types, including their properties and behaviors.
+- **Structure:** Each helicopter type has its own XML file that specifies its attributes, such as fuel capacity, bomb capacity, and rotor properties.
 
 ## Harmony Patching
-- **Non-Destructive Patching**: Use Harmony to patch methods when altering RimWorld's core behaviors. Ensure all patches are reversible and non-destructive to maintain game integrity.
-- **Target Specific Methods**: Apply patches only to the necessary functions to minimize impact on performance and maintain compatibility with other mods.
+
+- **Purpose:** To integrate the mod with the base game and other mods, Harmony patches are used to modify existing game functions.
+- **Usage:** Ensure that Harmony is correctly referenced and that patches are applied correctly to avoid conflicts.
 
 ## Suggestions for Copilot
-- **Generate Method Stubs**: Use Copilot to quickly generate stub methods for your classes (`CompProps_Rotor`, `RotorComponent`, etc.) to streamline development.
-- **Pattern Recognition**: Identify and suggest consistent method patterns based on existing codebase structures.
-- **XML Annotation**: Help suggest and auto-complete XML tags and structures based on existing mod conventions and required fields.
-- **Harmony Patches**: Aid in drafting Harmony patches by suggesting method signatures and potential patches for specific game methods.
 
----
+- **Useful Snippets:**
+  - **C# Component Snippets:** Common patterns for creating components that interact with the game's mechanics.
+  - **XML Def Snippets:** Templates for defining new items, buildings, and vehicles.
+  - **Harmony Patch Snippets:** Examples of how to create and apply Harmony patches.
 
-For more information on contributing to this project or troubleshooting issues, reach out to the community via our Discord channel. Be sure to use appropriate logging tools such as RimSort to identify and resolve errors efficiently.
+- **Coding Standards:**
+  - Follow the RimWorld coding standards and conventions.
+  - Ensure that code is maintainable and well-documented.
+
+- **Testing and Validation:**
+  - Validate that patches do not conflict with other mods.
+  - Test new features thoroughly in game to ensure they work as expected.
+
+By following these guidelines and utilizing Copilot effectively, you can contribute to the development of the ELIFSRTSHelicopters mod and enhance the gaming experience for RimWorld players.
 
 ## Project Solution Guidelines
 - Relevant mod XML files are included as Solution Items under the solution folder named XML, these can be read and modified from within the solution.
@@ -40,3 +61,21 @@ For more information on contributing to this project or troubleshooting issues, 
 - When making functional changes in this mod, ensure the documented features stay in sync with implementation; use the in-solution `.github` copy as the primary file.
 - In the solution is also a project called Assembly-CSharp, containing a read-only version of the decompiled game source, for reference and debugging purposes.
 - For any new documentation, update this copilot-instructions.md file rather than creating separate documentation files.
+
+
+## Temporary files
+
+- Do not create temporary files, build output, test artifacts, or Copilot session
+  folders inside the mod root.
+- Store temporary artifacts under `%USERPROFILE%\CopilotTemp\[modname]`.
+- Direct build and test output there as well, without changing project settings.
+- Clean up task-specific temporary artifacts when finished.
+
+## Hard rules (must follow)
+- Do NOT run commands that modify the repo (no git commit, git apply, dotnet format) unless explicitly asked.
+- Prefer minimal reads: read only the smallest code region needed (around the suspicious lines).
+- Use SonarQubeMCP to query SonarQube issues and quality gates for this project before addressing SonarQube findings.
+- Use RimworldMCP to inspect RimWorld logs, exceptions, loaded mods, and game definitions when relevant.
+- Use ModIssuesMCP's `get_mod_issues` tool to retrieve this mod's Trello issues when requested. Pass the absolute mod root containing `About\About.xml` as `mod_path`, not the `Source` folder; if unsure, ask the user. Check the freshness metadata; cached issues may not be current.
+- MCP tools may require enabling or approval in Visual Studio. Report unavailable tools or errors rather than guessing results.
+
