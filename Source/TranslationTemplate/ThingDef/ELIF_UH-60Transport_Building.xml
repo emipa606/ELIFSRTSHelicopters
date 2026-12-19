@@ -1,6 +1,5 @@
-﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml version="1.0" encoding="UTF-8"?>
 <LanguageData>
-  
   <!-- EN: UH-60 Blackhawk (Transport) -->
   <ELIFUH-60Transport.label>UH-60 Blackhawk (Transport)</ELIFUH-60Transport.label>
   <!-- EN: <size=14><b>DESCRIPTION:</b></size>\nThe UH-60 is a helicopter designed for general medium to long range transport of goods and personnel.\n\n<size=14><b>BASIC STATS:</b></size>\nHealth: 900\n\n<size=14><b>LOGISTICS POTENTIAL:</b></size>\nCargo Capacity: 1000kg\nSpeed: 6\nPassenger Capacity: 1-8\nFuel Per Tile: 8\nFuel Capacity: 720\nRound Trip Range: 45\nFull Range: 90\nInternal Power: 900w\n\n<size=14><b>ATTACK POTENTIAL:</b></size>\nBombing Run Capacity: n/a\nPrecision Run Capacity: n/a\nSpread: n/a\nDistance between drops: n/a -->
@@ -27,5 +26,4 @@ Spread: n/a
 Distance between drops: n/a</ELIFUH-60Transport.description>
   <!-- EN: {0} is ready to launch again. -->
   <ELIFUH-60Transport.comps.CompLaunchable.cooldownEndedMessage>{0} is ready to launch again.</ELIFUH-60Transport.comps.CompLaunchable.cooldownEndedMessage>
-  
 </LanguageData>
